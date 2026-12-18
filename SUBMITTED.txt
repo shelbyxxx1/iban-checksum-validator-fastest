@@ -1,0 +1,5 @@
+submission 01a286b2-a63c-742c-8378-3ec2eb969efa
+competition u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9
+entry commit fd8d4b23f071a9d3e47f99f4e20d78e563613d74
+kit check 17 passed 0 failed 7 skipped
+owner view checked
